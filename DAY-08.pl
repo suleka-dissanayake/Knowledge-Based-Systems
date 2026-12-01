@@ -19,12 +19,12 @@ has_service(wifi, 201).
 has_service(ac, 201).
 has_service(ac, 202).
 
-room_premium(X) :- room_type(X, deluxe), has_service(X, 101).
+room_premium(X) :- room(X, deluxe), has_service(X, 101).
 room_comfortable(X) :- has_service(X, ac), has_service(X, wifi).
-delux_reserve(G) :- room_type(R, deluxe), reserved(G,R), nl.
+delux_reserve(G) :- room(R, deluxe), reserved(G,R), nl.
 
 % guest(X).
-% room_type(X, deluxe).
+% room(X, deluxe).
 % reserved(bob, X).
 % has_service(X, 101).
-% room_type(R, deluxe), reserved(G,R), nl.
+% room(R, deluxe), reserved(G,R), nl.
