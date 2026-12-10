@@ -1,3 +1,6 @@
+% A tea shop owner has two unmarked jugs, one holding 5 litres and one holding 3 litres, and an unlimited water supply. A customer orders exactly 4 litres of water.
+% Define the state and all possible operations (fill, empty, pour), and find the sequence of operations that leaves exactly 4 litres in one jug. Explain how you would prevent the search from repeating states.
+
 goal(state(X,Y)) :- X=:=2 ; Y=:=2.
 
 move(state(X,Y),state(4,Y),'Fill 4') :- X<4.

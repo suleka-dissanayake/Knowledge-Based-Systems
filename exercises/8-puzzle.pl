@@ -1,3 +1,7 @@
+% Explain how the 8-puzzle state is represented as a list, and describe how move/2 and path/2 work together to search for a solution. (10 marks)
+% Critically evaluate the move/2 rules. Are they complete and correct? Explain why solve. fails to reach the goal state, and show how you would fix it. (15 marks)
+% Compare the depth-first search used here with breadth-first search and A* using the Manhattan distance heuristic. Which would you recommend for the 8-puzzle, and why? (15 marks)
+
 % Initial state and goal state
 
 start([1,2,3,4,0,6,7,5,8]).
