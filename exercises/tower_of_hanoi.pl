@@ -1,3 +1,6 @@
+% A data centre archives four stacked storage boxes of different sizes on shelf A. They must be moved to shelf C using shelf B as a temporary spot. Only one box can be moved at a time, and a larger box may never be placed on a smaller one.
+% Give the sequence of moves for 3 boxes, derive the general formula for the minimum number of moves for N boxes, and calculate how long the 4-box job takes if each move takes 45 seconds.
+
 hanoi(0, _, _, _, 0) :- !.
 
 hanoi(N, From, To, Aux, Moves) :-

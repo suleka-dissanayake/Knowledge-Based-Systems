@@ -1,4 +1,5 @@
-% State: (Location, RoomA, RoomB)
+% An autonomous cleaning robot works in a hospital with two wards, A and B. It starts in ward A, and both wards are dirty. At each step it can clean the ward it is in, or move to the other ward.
+% Represent the world as a state, list all possible actions, and find all action sequences (without repeating a state) that leave both wards clean. Which sequence uses the fewest actions?
 
 move((a,dirty,B), (a,clean,B)).
 move((b,A,dirty), (b,A,clean)).
